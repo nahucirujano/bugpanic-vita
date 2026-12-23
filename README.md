@@ -8,17 +8,15 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 
 ## Features
 
-* **Full game:** Adventure mode (5 worlds, with their stories), Normal and Hard, Score Trials, Jigsaw Puzzle, History, Local Score and the Tutorial.
+* **Full game:** Adventure mode (5 worlds, with their stories), Normal and Hard, Score Trials, and Jigsaw Puzzle.
 * **60 FPS.** During gameplay the CPU runs at **444 MHz**, an official Vita clock speed (no overclocking plugin needed). Menus run at 333 MHz.
 * **Twin-stick controls:** the left stick moves Reco and the right stick moves an aim cursor; hold R to charge a Burst Seed and sweep the cursor over enemies to mark them, release to throw.
 * **Touch screen always works**, as on the iPhone. The on-screen sticks hide while you use the physical sticks and come back when you touch the screen.
 * **Options Menu** (press SELECT):
 
   * **LOCK ON / DIRECT** and **CHARGE BUTTON**: assign them to any of × ○ □ △ L R.
-  * **AIM SENSITIVITY:** SLOW, MEDIUM (default) or FAST cursor speed.
-  * **RETICLE COLOR:** WHITE, RED, YELLOW, GREEN, CYAN or BLACK, for the aim cursor and the charge reticle (useful in the ice world). The gold LOCK ON mark keeps its color.
-  * **Default Setting** restores the defaults.
-* **Side bezel** with characters and bugs from the game's own story art.
+  * **AIM SENSITIVITY:** Slow, Medium (default) or Fast cursor speed.
+  * **RETICLE COLOR:** white, red, yellow, green, cyan or black for the aim cursor and the charge reticle (useful in the ice world). The gold LOCK ON mark keeps its color.
 * **Screenshots:** **L + R + SELECT** saves a PNG to `ux0:data/bugpanic/shots/`.
 * **LiveArea Manual:** 13 pages covering story, controls, Burst Seeds, scoring, modes and options.
 
