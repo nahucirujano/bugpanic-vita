@@ -11,7 +11,7 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 ## Features
 
 <p align="center">
-   <img width="255" alt="shot_022" src="https://github.com/user-attachments/assets/988f8674-be73-481a-b529-f081f653f5ed" />
+  <img width="255" alt="shot_022" src="https://github.com/user-attachments/assets/988f8674-be73-481a-b529-f081f653f5ed" />
   <img width="255" alt="shot_001" src="https://github.com/user-attachments/assets/414dd3a0-29ea-4059-8790-11593fd45e3f" />
   <img width="255" alt="shot_003" src="https://github.com/user-attachments/assets/72d1d394-da80-4804-ac83-bcf522de3d03" />
 </p>
@@ -30,11 +30,7 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 
 ## Controls
 
-<p align="center">
-v<img width="255" alt="shot_013" src="https://github.com/user-attachments/assets/3193f338-edbd-40a4-87de-b70247466caa" />
-  <img width="255" alt="shot_006" src="https://github.com/user-attachments/assets/b49cdf75-0349-49b8-bf35-6eee62e8eb53" />
-  <img width="255" alt="shot_014" src="https://github.com/user-attachments/assets/f348ffed-7340-4a66-ade0-bf43efdc1a44" />
-</p>
+<img width="3072" height="4096" alt="IMG_20261222_212528" src="https://github.com/user-attachments/assets/67311c79-f059-4490-bd9a-126dfc834f35" />
 
 Default buttons. LOCK ON / DIRECT and CHARGE BUTTON can be changed in the Options Menu.
 
@@ -59,7 +55,11 @@ Default buttons. LOCK ON / DIRECT and CHARGE BUTTON can be changed in the Option
 
 ## Requirements
 
-<img width="3072" height="4096" alt="IMG_20261222_212528" src="https://github.com/user-attachments/assets/67311c79-f059-4490-bd9a-126dfc834f35" />
+<p align="center">
+  <img width="255" alt="shot_013" src="https://github.com/user-attachments/assets/3193f338-edbd-40a4-87de-b70247466caa" />
+  <img width="255" alt="shot_006" src="https://github.com/user-attachments/assets/b49cdf75-0349-49b8-bf35-6eee62e8eb53" />
+  <img width="255" alt="shot_014" src="https://github.com/user-attachments/assets/f348ffed-7340-4a66-ade0-bf43efdc1a44" />
+</p>
 
 * A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.
 * **kubridge v0.3.1 Hotfix by bythos14** installed (`ur0:tai/kubridge.skprx` listed under `*KERNEL` in `ur0:tai/config.txt`).
