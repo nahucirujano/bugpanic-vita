@@ -99,6 +99,14 @@ The bezel is included in the VPK. To use your own artwork, place a PNG named `be
 
 ## How the port works
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=QDOexF3SwTU">
+    <img width="640" alt="Watch Gameplay Video on YouTube" src="https://github.com/user-attachments/assets/9dbc0b66-c63d-4e8d-adca-f27c0da38713" />
+  </a>
+  <br>
+  <em>Click the image above to watch 60 FPS gameplay on YouTube</em>
+</p>
+
 Mushihimesama Bug Panic for iOS is an ARMv7 program written in Objective-C, using OpenGL ES 1.1, OpenAL and UIKit. The Vita has the same CPU architecture (32-bit ARMv7), so the original machine code runs natively. The port rebuilds the environment around it.
 
 * **Loader.** On the first launch the port extracts the iOS executable and converts it into a simple image (`game.bin`). This executable was built without relocation data, so the port carries its own table of the 68,891 addresses that must be moved, rebuilt from an analysis of the game. The loader maps the image into executable memory through kubridge, applies the relocations and connects every import to a Vita implementation.
