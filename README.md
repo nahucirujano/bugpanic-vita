@@ -1,5 +1,7 @@
 # Mushihimesama Bug Panic for PlayStation Vita
 
+<img width="4096" height="3072" alt="IMG_20261222_211040" src="https://github.com/user-attachments/assets/2c6b9d71-e553-4383-8b05-516b859952d0" />
+
 An unofficial PlayStation Vita port of iOS **Mushihimesama Bug Panic** (CAVE, 2010, version 1.0.7).
 
 The port runs the original iOS game code on the Vita through a custom loader that recreates the parts of iOS the game needs. Play with twin sticks and buttons or with the touch screen, just like on the iPhone, with side bezels and an options menu for the physical controls.
@@ -7,6 +9,12 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 > This project contains **no game files**. You need your own copy of the iOS game.
 
 ## Features
+
+<p align="center">
+   <img width="255" alt="shot_022" src="https://github.com/user-attachments/assets/988f8674-be73-481a-b529-f081f653f5ed" />
+  <img width="255" alt="shot_001" src="https://github.com/user-attachments/assets/414dd3a0-29ea-4059-8790-11593fd45e3f" />
+  <img width="255" alt="shot_003" src="https://github.com/user-attachments/assets/72d1d394-da80-4804-ac83-bcf522de3d03" />
+</p>
 
 * **Full game:** Adventure mode (5 worlds, with their stories), Normal and Hard, Score Trials, and Jigsaw Puzzle.
 * **60 FPS.** During gameplay the CPU runs at **444 MHz**, an official Vita clock speed (no overclocking plugin needed). Menus run at 333 MHz.
@@ -21,6 +29,12 @@ The port runs the original iOS game code on the Vita through a custom loader tha
 * **LiveArea Manual:** 13 pages covering story, controls, Burst Seeds, scoring, modes and options.
 
 ## Controls
+
+<p align="center">
+v<img width="255" alt="shot_013" src="https://github.com/user-attachments/assets/3193f338-edbd-40a4-87de-b70247466caa" />
+  <img width="255" alt="shot_006" src="https://github.com/user-attachments/assets/b49cdf75-0349-49b8-bf35-6eee62e8eb53" />
+  <img width="255" alt="shot_014" src="https://github.com/user-attachments/assets/f348ffed-7340-4a66-ade0-bf43efdc1a44" />
+</p>
 
 Default buttons. LOCK ON / DIRECT and CHARGE BUTTON can be changed in the Options Menu.
 
@@ -45,6 +59,8 @@ Default buttons. LOCK ON / DIRECT and CHARGE BUTTON can be changed in the Option
 
 ## Requirements
 
+<img width="3072" height="4096" alt="IMG_20261222_212528" src="https://github.com/user-attachments/assets/67311c79-f059-4490-bd9a-126dfc834f35" />
+
 * A PlayStation Vita with HENkaku / h-encore / Ensō. Tested on PCH-2000 and PCH-1000, both on firmware 3.60 with Ensō.
 * **kubridge v0.3.1 Hotfix by bythos14** installed (`ur0:tai/kubridge.skprx` listed under `*KERNEL` in `ur0:tai/config.txt`).
 * **libshacccg.suprx** extracted to `ur0:data/` (required by vitaGL).
@@ -54,6 +70,8 @@ Default buttons. LOCK ON / DIRECT and CHARGE BUTTON can be changed in the Option
   * The port checks this on first launch and tells you if your copy is encrypted or a different version.
 
 ## Installation
+
+<img width="3072" height="4096" alt="IMG_20261222_212559" src="https://github.com/user-attachments/assets/41b8553f-7f35-4aef-9eb4-41693339e4be" />
 
 No PC tools are needed: the port prepares the game files by itself on the first launch.
 
